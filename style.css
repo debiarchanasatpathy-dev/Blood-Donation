@@ -1,0 +1,10 @@
+body{
+  text-align:center;
+background-image:url("Blood.jpeg");
+  background-size: cover;
+  color:white;
+}
+input{
+    background-color:white;
+    color:red;
+}
